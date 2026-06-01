@@ -1,0 +1,61 @@
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Local secrets and machine-specific config
+.env
+.env.*
+!.env.example
+*.local
+
+# AnimeV-Auto generated assets
+downloaded_scenes/
+audio/
+rendered_clips/
+animev_temp_debug/
+temp/
+tmp/
+output/
+outputs/
+
+# Rendered media files
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Keep project examples and docs trackable
+!sample_tasks.json
+!README.md
+
+# FFmpeg and large model/workflow runtime drops
+ffmpeg/
+models/
+checkpoints/
+*.safetensors
+*.ckpt
+
+# Editor and OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary alternate Git metadata used by Codex when .git is locked
+_git_push_repo/

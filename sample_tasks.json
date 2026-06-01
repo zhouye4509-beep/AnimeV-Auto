@@ -1,0 +1,18 @@
+{
+  "scenes": [
+    {
+      "index": 1,
+      "image": "downloaded_scenes/scene_0001.png",
+      "audio": "audio/scene_0001.mp3",
+      "line": "沈清河站在雨夜的街口，终于等到了顾北辰的回信。",
+      "word_boundaries": []
+    },
+    {
+      "index": 2,
+      "image": "downloaded_scenes/scene_0002.png",
+      "audio": "audio/scene_0002.mp3",
+      "line": "她抬起头，城市的灯光像潮水一样从眼前退去。",
+      "word_boundaries": []
+    }
+  ]
+}
